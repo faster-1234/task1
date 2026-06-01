@@ -9,4 +9,6 @@ urlpatterns = [
     path('api/workspaces/', include('workspaces.urls')),
 
     path('api/tasks/', include('tasks.urls')),
+
+    path('api/activities/', include('activities.urls')),
 ]

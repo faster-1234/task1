@@ -2,7 +2,8 @@ from django.urls import path
 
 from .views import (
     WorkspaceListCreateView,
-    InviteMemberView
+    InviteMemberView,
+    RemoveMemberView
 )
 
 urlpatterns = [
@@ -17,5 +18,11 @@ urlpatterns = [
         '<int:workspace_id>/invite/',
         InviteMemberView.as_view(),
         name='invite-member'
+    ),
+
+    path(
+        '<int:workspace_id>/members/<int:user_id>/remove/',
+        RemoveMemberView.as_view(),
+        name='remove-member'
     ),
 ]
