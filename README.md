@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This is a Django-based project for **Task 1** at Multiicon.
+This is a Django-based project for **Task 1** 
 
 ## Features
 
@@ -60,10 +60,4 @@ This is a Django-based project for **Task 1** at Multiicon.
 └── README.md
 ```
 
-## Contributing
 
-Feel free to submit issues and pull requests.
-
-## License
-
-This project is private for Multiicon.
